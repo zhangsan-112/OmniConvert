@@ -1,0 +1,22 @@
+# Gradle & Build outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+.cxx/
+.externalNativeBuild/
+
+# Local SDK path & IDE config
+local.properties
+*.iml
+.idea/
+.DS_Store
+Thumbs.db
+
+# Signing keystores & local secrets
+*.jks
+*.keystore
+
+# Unrelated sub-project in local workspace
+antigravity-account-switcher/
